@@ -197,6 +197,7 @@ Requisitos y credenciales: ver [`CONTRIBUTING.md`](CONTRIBUTING.md).
 Esta serie de contenidos técnicos documenta cómo aplicar Quality Assurance a lo largo de todo el ciclo de vida del dato deportivo, desde la captura y las transformaciones hasta la visualización final. Cada entrega parte de un problema concreto detectado en el proyecto y lo convierte en un check ejecutable y reproducible en CI.
 
 - [00 · Introducción: QA en el ciclo de datos deportivos](docs/qa-series/00-intro-qa-ciclo-datos.md)
+- [04 · Integridad del pipeline: cuando el SQL y el JSON dejan de coincidir](docs/qa-series/04-integridad-pipeline.md)
 - [05 · Testing del dashboard: cuando el gráfico está bien y el dato está mal](docs/qa-series/05-testing-dashboard.md)
 
 ### Reproducirlo
@@ -205,6 +206,9 @@ Esta serie de contenidos técnicos documenta cómo aplicar Quality Assurance a l
 python labs/dashboard-contract/check_provenance.py
 python labs/dashboard-contract/check_consistency.py
 python labs/dashboard-contract/check_consistency.py --data-path labs/dashboard-contract/fixtures/data_sample.json   # debe FALLAR
+python labs/pipeline-integrity/check_registry.py
+python labs/pipeline-integrity/check_schema_contract.py
+python labs/pipeline-integrity/check_cross_query.py
 ```
 
 ## 🎯 Qué demuestra este repo

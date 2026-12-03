@@ -139,5 +139,5 @@ Primero tenemos que asegurarnos de que esos datos merezcan nuestra confianza.
 1. Validación de captura *(próximamente)*
 2. Testing de cálculos *(próximamente)*
 3. Testing temporal *(próximamente)*
-4. Integridad del pipeline *(próximamente)*
+4. [Integridad del pipeline](04-integridad-pipeline.md) ← ya publicada
 5. [Testing del dashboard](05-testing-dashboard.md) ← ya publicada
