@@ -21,6 +21,9 @@ python labs/dashboard-contract/check_consistency.py
 python labs/dashboard-contract/check_consistency.py --data-path labs/dashboard-contract/fixtures/data_sample.json
 ```
 
+También podés apuntar los scripts a otro archivo con la variable de entorno
+`DATA_PATH` (usada por los tests para el fixture) o con `--data-path`.
+
 También podés correr la suite automatizada con `pytest`:
 
 ```bash

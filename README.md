@@ -183,7 +183,7 @@ genera ejecutando las queries de `SQL/phase_2_core/` contra BigQuery.
 python scripts/refresh_data.py            # regenera data.json
 python scripts/refresh_data.py --dry-run  # ejecuta sin escribir
 python scripts/refresh_data.py --check    # valida data.json sin tocar BigQuery
-npm test                                  # 49 tests (18 frontend + 31 Python)
+npm test                                  # suite completa (frontend + Python)
 ```
 
 El script **valida el contrato del frontend antes de escribir**: si el resultado

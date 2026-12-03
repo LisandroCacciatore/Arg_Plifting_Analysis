@@ -166,7 +166,10 @@ def run_checks(data_path: Path) -> bool:
             )
 
     # 5. _meta.generado_por == "scripts/refresh_data.py".
-    if generador != EXPECTED_GENERATOR:
+    #    Si ya falló el check 2 por ausencia o vacío, no repetir el FAIL.
+    if not isinstance(generador, str) or not generador.strip():
+        pass  # ya reportado en el check 2
+    elif generador != EXPECTED_GENERATOR:
         _fail(
             f"_meta.generado_por debe ser {EXPECTED_GENERATOR!r}, "
             f"se encontró {generador!r}"
