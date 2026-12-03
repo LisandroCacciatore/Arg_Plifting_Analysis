@@ -193,6 +193,8 @@ def check_particiones_universo(payload: dict[str, Any]) -> bool:
         if s != total_q1:
             errors.append(f"{key} suma {s} != {total_q1}")
 
+    # q6a_peso filtra AND WeightClassKg IS NOT NULL en QueryCapa01.sql
+    # (excluye 81 participaciones sin categoría de peso registrada); por eso <=.
     q6 = payload.get("q6a_peso")
     if isinstance(q6, list) and q6:
         s_q6 = sum(r.get("participaciones", 0) for r in q6)
